@@ -24,6 +24,23 @@
 
 ## Rooms
 Here rooms are shown surrounded by | and -. These and everything outside them do not appear on the program.
+
+Room format in pseudocode:
+
+```
+If F=RoomNumber: Then
+	If(Position is not equal to obstacle): Then
+		Positions = Temp positions
+	EndIf
+	If(G = 0):Then
+		Draw room
+	EndIf
+	If(Position = Exit):
+		Exit
+	EndIf
+EndIf
+```
+
 ### Room 1
 ```
 Goes to room 5
@@ -84,7 +101,7 @@ The '4' is a chest that contais gold. It might have been robbed by the time you 
 ### Room 6
 ```
 +------------------+
-|1 1M->Weapon lvl n|
+|1 nM->Weapon lvl n|
 |2 5M->Health      |
 |                  |
 |                 0-Here appears the money left
