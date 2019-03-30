@@ -1,5 +1,5 @@
 # ADVENTURE Program
-#Variables used
+# Variables used
 * A: Position on the horizontal axis
 * B: Position on the vertical axis
 * C: Key pressed
@@ -14,7 +14,7 @@
 * L: Health
 * M: Enemy health
 * Y, Z: Loop variables
-#Gotos
+# Gotos
 * A: Menu
 * 0: Goes to the room section
 * 1: Goes to the movement section
@@ -28,7 +28,7 @@ Here rooms are shown surrounded by | and -. These and everything outside them do
 ```
 Goes to room 5
 +|-----------------+
-|A0               O|
+|A0               O-Goes to room 2
 | 0 0 +++x+++++++++|
 | 0 0 +++O+++++++++|
 |   0O+++++++++++++|
@@ -37,14 +37,15 @@ Goes to room 5
 ```
 ` x O `
 The x is a bush cuttable with a weapon
-The O is the shop (room X)
+
+The O is the shop (room 6)
 ### Room 2
 ```
   Return to room 1
 +-|----------------+
 |0 000000000000000S|
 |0 000000000000000S|
-|0                S->River. Goes to room 3
+|0                S-River. Goes to room 3
 |00000000000000000S|
 +------------------+
 ```
@@ -89,7 +90,7 @@ The '4' is a chest that contais gold. It might have been robbed by the time you 
 |                 0-Here appears the money left
 +------------------+
 ```
-Press a number to buy.
+Press a number to buy the item. The M means the cost
 Press [EXIT] to exit
 ### Room 7
 ```
@@ -102,6 +103,7 @@ Press [EXIT] to exit
 +------------------+
 ```
 Kill the monster to gain money. When you enter the room or the monster is killed it will reappear on a random location.
+The monsters health is dependant on the weapon level
 To exit go to the top right corner
 # Menu
 ## Load
