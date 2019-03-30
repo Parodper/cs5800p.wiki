@@ -14,8 +14,8 @@ If you exit the code using the AC key execute "0->DimZ" (or [0][Function][3][1][
 * If the loop ends check if the current cell content is below zero. If yes delete the last program location pushed and continue. If it isnt below zero get the last program location and jump there
 * If the stack is full or empty when a loop ends it will show an error
 
-Flowchar:
-![](https://imgur.com/uZfAi8T.png)
+Flowchart:
+![Flowchart](https://imgur.com/uZfAi8T.png)
 
 ## Characters
 
