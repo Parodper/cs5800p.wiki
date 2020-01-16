@@ -1,11 +1,9 @@
 # TRITRIS Program
 
-This is a implementation of tetris with 3 block pieces instead of 4.
+This is a implementation of tetris with 3 block pieces.
 
 To know the horizontal and vertical coordinates of a cell subtract 16 from the number until it's below 16.
-
 The number you got its the x coordinates and the number of times you substrated 16 its the y coordenates.
-
 Like this:
 
 `Cell = (X - 1) + (Y - 1)*16`
@@ -22,7 +20,7 @@ Like this:
 * C: Piece
 * D: Points
 * I: Key pressed
-* K: Flag for ignoring input to move the piece 1 second faster
+* K: Flag for ignoring input to move the piece faster
 * X, Y: Loop variables
 * Z: Number of cells
 * Z[]: Cells
@@ -40,27 +38,33 @@ Like this:
  0
  0
 ```
+Can change to piece 2
 ### Piece 2
 ```
  000
 ```
+Can change to piece 1
 ### Piece 3
 ```
  0
  00
 ```
+Can change to piece 5
 ### Piece 4
 ```
  00
  0
 ```
+Can change to piece 6
 ### Piece 5
 ```
   0
  00
 ```
+Can change to piece 3
 ### Piece 6
 ```
  00
   0
 ```
+Can change to piece 4
