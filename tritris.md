@@ -2,9 +2,9 @@
 
 This is a implementation of tetris with 3 block pieces.
 
-To know the horizontal and vertical coordinates of a cell subtract 16 from the number until it's below 16.
+To know the horizontal and vertical coordinates of a cell subtract 16 from the memory location until it's below 16.
 The number you got its the x coordinates and the number of times you substrated 16 its the y coordenates.
-Like this:
+The formulae to convert between memory location and coordinates is:
 
 `Cell = (X - 1) + (Y - 1)*16`
 
