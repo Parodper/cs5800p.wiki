@@ -6,7 +6,7 @@ To change the number of cells and possible nested loops modify the value of the 
 
 The only input is by the CASIO Basic INPUT function, and the only output its the builtin OUTPUT function
 
-If you exit the code using the AC key execute "0->DimZ" (or [0][Function][3][1][SHIFT][.]) to free memory
+If you exit the code using the AC key execute "0->DimZ" (or [0][Function][3][1][SHIFT][.]) to free the memory
 
 ## Loop algorithm
 
@@ -19,16 +19,16 @@ Flowchart:
 
 ## Characters
 
-|Character|Numerical value|Function|
-|---------|---------------|--------|
-|+        |77 | Adds one to the current cell value|
-|-        |67 | Subtracs one from the current cell value|
-|\*       |24 | Increases the cell pointer|
-|÷        |87 | Decreases the cell pointer|
-|(        |43 | Opens loop|
-|)        |44 | Ends loop|
-|,        |45 | Gets input and saves it on the current cell overwriting|
-|.        |26 | Shows the current cell value|
+|Character|Numerical value|Function                                                |
+|---------|---------------|--------------------------------------------------------|
+|+        |77             | Adds one to the current cell value                     |
+|-        |67             | Subtracs one from the current cell value               |
+|\*       |24             | Increases the cell pointer                             |
+|÷        |87             | Decreases the cell pointer                             |
+|(        |43             | Opens loop                                             |
+|)        |44             | Ends loop                                              |
+|,        |45             | Gets input and saves it on the current cell overwriting|
+|.        |26             | Shows the current cell value                           |
 
 ## Variables
 * A: Key input
@@ -42,9 +42,16 @@ Flowchart:
 * I: Number of cells
 * Y: Loop stack size 
 * Z: Z[] size. Z = C + I + Y
-* Z[]: Stack
+* Z[]: Memory
 
 ## Gotos
 * 0: Input section
 * 1: Error handling
 * 2: Program reading
+
+## Memory Layout
+     | Program | Cells   | Loop Stack
+     +---------+---------+---------+
+    |*|0|0|...|*|0|0|...|*|0|-|...|*|
+     1-2-3-....C.........I.........Y Z
+     1         10        1024      1034
