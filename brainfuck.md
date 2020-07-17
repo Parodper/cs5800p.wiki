@@ -54,4 +54,17 @@ Flowchart:
      +---------+---------+---------+
     |*|0|0|...|*|0|0|...|*|0|-|...|*|
      1-2-3-....C.........I.........Y Z
-     1         10        1024      1034
+     1         10        1010      1020
+
+## Errors
+
+Error format:
+
+    Error:
+    (Error description) L:   (Char position of the error)
+
+
+|Error description|Meaning                                                                   |Error code stored on H|
+|-----------------|--------------------------------------------------------------------------|----------------------|
+|)?               | Too many nested loops. The stack pointer has gone beyond the stack size. | -1                   |
+|(?               | Missing '('. A ')' was found but the stack is empty.                     | 0                    |
