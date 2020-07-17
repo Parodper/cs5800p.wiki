@@ -20,6 +20,6 @@ Example game:
 * C, F, H, J: Position on the vertical axis
 ## Gotos
 * 0: Main loop
-* 1: Key manager
+* 1: Keypress handler
 * 2: Waits for key to stop beign pressed
 * 3: End program
